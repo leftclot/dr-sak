@@ -1,0 +1,12 @@
+# Other projects that share this folder
+AE-GroupSnap/
+Premiere/
+To do.txt
+
+# Blackmagic's API reference: kept locally for development, not ours to publish
+DaVinciResolveScript.pyi
+resolve_api_README.md
+
+# Local tool settings and Python caches
+.claude/
+__pycache__/
